@@ -59,7 +59,7 @@ spec:
           app:
             image:
               repository: docker.io/valkey/valkey
-              tag: 8.1.3@sha256:fea8b3e67b15729d4bb70589eb03367bab9ad1ee89c876f54327fc7c6e618571
+              tag: 9.2.1@sha256:1b0f8bddc9e92cfb06880738844dcfab84133c7b6a4825f5379cfcd7b8d53c70
 
     service:
       app:
